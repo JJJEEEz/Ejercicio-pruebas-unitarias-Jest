@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1783797813283" clover="3.2.0">
+  <project timestamp="1783797813284" name="All files">
+    <metrics statements="18" coveredstatements="17" conditionals="8" coveredconditionals="8" methods="7" coveredmethods="6" elements="33" coveredelements="31" complexity="0" loc="18" ncloc="18" packages="1" files="2" classes="2"/>
+    <file name="inventario.js" path="E:\usuario\Escritorio\Proyectos\fullstack\11 de julio\pruebas-inventario\src\inventario.js">
+      <metrics statements="16" coveredstatements="16" conditionals="8" coveredconditionals="8" methods="6" coveredmethods="6"/>
+      <line num="1" count="5" type="stmt"/>
+      <line num="4" count="3" type="stmt"/>
+      <line num="5" count="3" type="stmt"/>
+      <line num="11" count="5" type="cond" truecount="4" falsecount="0"/>
+      <line num="12" count="2" type="stmt"/>
+      <line num="14" count="3" type="stmt"/>
+      <line num="18" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="19" count="2" type="stmt"/>
+      <line num="23" count="4" type="stmt"/>
+      <line num="24" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="25" count="2" type="stmt"/>
+      <line num="27" count="4" type="stmt"/>
+      <line num="31" count="3" type="stmt"/>
+      <line num="32" count="3" type="stmt"/>
+      <line num="33" count="3" type="stmt"/>
+      <line num="36" count="5" type="stmt"/>
+    </file>
+    <file name="notificaciones.js" path="E:\usuario\Escritorio\Proyectos\fullstack\11 de julio\pruebas-inventario\src\notificaciones.js">
+      <metrics statements="2" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="0"/>
+      <line num="3" count="0" type="stmt"/>
+      <line num="6" count="5" type="stmt"/>
+    </file>
+  </project>
+</coverage>

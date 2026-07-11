@@ -1,0 +1,19 @@
+{
+  "name": "pruebas-inventario",
+  "version": "1.0.0",
+  "description": "Pruebas unitarias de un sistema de inventario con Jest",
+  "main": "src/inventario.js",
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
